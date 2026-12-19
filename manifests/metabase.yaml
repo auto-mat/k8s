@@ -27,7 +27,7 @@ spec:
     spec:
       containers:
       - name: metabase
-        image: metabase/metabase:v0.63.x
+        image: metabase/metabase:v0.64.x
         imagePullPolicy: "IfNotPresent"
         ports:
         - containerPort: 3000
